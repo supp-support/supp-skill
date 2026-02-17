@@ -46,4 +46,4 @@ Supp classifies customer messages into **315 intents** across 13 categories and 
 
 ## License
 
-PolyForm Noncommercial 1.0.0
+CC BY-SA 4.0
