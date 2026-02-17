@@ -14,7 +14,13 @@ Type `/supp` in Claude Code and it knows how to:
 
 ## Install
 
-Copy the skill to your Claude Code skills directory:
+```bash
+npx supp-skill
+```
+
+This installs the skill to `~/.claude/skills/supp/` (available in all projects).
+
+Or install manually:
 
 ```bash
 # Personal (available in all projects)
